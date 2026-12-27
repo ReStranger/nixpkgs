@@ -7,7 +7,7 @@
 }:
 
 python3Packages.buildPythonApplication (finalAttrs: {
-  pname = "cmake-lint";
+  pname = "cmakelint";
   version = "1.4.3";
   pyproject = true;
 
@@ -37,6 +37,6 @@ python3Packages.buildPythonApplication (finalAttrs: {
     changelog = "https://github.com/cmake-lint/cmake-lint/releases/tag/${finalAttrs.version}";
     license = lib.licenses.asl20;
     maintainers = [ lib.maintainers.luftmensch-luftmensch ];
-    mainProgram = "cmakelint";
+    mainProgram = finalAttrs.pname;
   };
 })
